@@ -798,6 +798,166 @@
     {
       "id": "p-caroline-b-cooney",
       "name": "Caroline B. Cooney"
+    },
+    {
+      "id": "p-milton-subotsky",
+      "name": "Milton Subotsky"
+    },
+    {
+      "id": "p-john-carradine",
+      "name": "John Carradine"
+    },
+    {
+      "id": "p-donald-pleasence",
+      "name": "Donald Pleasence"
+    },
+    {
+      "id": "p-christopher-lee",
+      "name": "Christopher Lee"
+    },
+    {
+      "id": "p-r-chetwynd-hayes",
+      "name": "R. Chetwynd-Hayes"
+    },
+    {
+      "id": "p-kevin-connor",
+      "name": "Kevin Connor"
+    },
+    {
+      "id": "p-stephen-jones",
+      "name": "Stephen Jones"
+    },
+    {
+      "id": "p-pat-birch",
+      "name": "Pat Birch"
+    },
+    {
+      "id": "p-ken-finkelman",
+      "name": "Ken Finkelman"
+    },
+    {
+      "id": "p-michelle-pfeiffer",
+      "name": "Michelle Pfeiffer"
+    },
+    {
+      "id": "p-maxwell-caulfield",
+      "name": "Maxwell Caulfield"
+    },
+    {
+      "id": "p-adrian-zmed",
+      "name": "Adrian Zmed"
+    },
+    {
+      "id": "p-christopher-mcdonald",
+      "name": "Christopher McDonald"
+    },
+    {
+      "id": "p-peter-frechette",
+      "name": "Peter Frechette"
+    },
+    {
+      "id": "p-leif-green",
+      "name": "Leif Green"
+    },
+    {
+      "id": "p-lorna-luft",
+      "name": "Lorna Luft"
+    },
+    {
+      "id": "p-alison-price",
+      "name": "Alison Price"
+    },
+    {
+      "id": "p-pamela-adlon",
+      "name": "Pamela Adlon"
+    },
+    {
+      "id": "p-eve-arden",
+      "name": "Eve Arden"
+    },
+    {
+      "id": "p-dody-goodman",
+      "name": "Dody Goodman"
+    },
+    {
+      "id": "p-sid-caesar",
+      "name": "Sid Caesar"
+    },
+    {
+      "id": "p-didi-conn",
+      "name": "Didi Conn"
+    },
+    {
+      "id": "p-tab-hunter",
+      "name": "Tab Hunter"
+    },
+    {
+      "id": "p-john-travolta",
+      "name": "John Travolta"
+    },
+    {
+      "id": "p-olivia-newton-john",
+      "name": "Olivia Newton-John"
+    },
+    {
+      "id": "p-stockard-channing",
+      "name": "Stockard Channing"
+    },
+    {
+      "id": "p-lorne-michaels",
+      "name": "Lorne Michaels"
+    },
+    {
+      "id": "p-william-shatner",
+      "name": "William Shatner"
+    },
+    {
+      "id": "p-james-marsden",
+      "name": "James Marsden"
+    },
+    {
+      "id": "p-john-waters",
+      "name": "John Waters"
+    },
+    {
+      "id": "p-katey-sagal",
+      "name": "Katey Sagal"
+    },
+    {
+      "id": "p-jordan-downey",
+      "name": "Jordan Downey"
+    },
+    {
+      "id": "p-kevin-stewart",
+      "name": "Kevin Stewart"
+    },
+    {
+      "id": "p-wanda-lust",
+      "name": "Wanda Lust"
+    },
+    {
+      "id": "p-troy-smith",
+      "name": "Troy Smith"
+    },
+    {
+      "id": "p-mike-will-downey",
+      "name": "Mike Will Downey"
+    },
+    {
+      "id": "p-matt-stone",
+      "name": "Matt Stone"
+    },
+    {
+      "id": "p-trey-parker",
+      "name": "Trey Parker"
+    },
+    {
+      "id": "p-kevin-james",
+      "name": "Kevin James"
+    },
+    {
+      "id": "p-malcolm-gladwell",
+      "name": "Malcolm Gladwell"
     }
   ],
   "works": [
@@ -3976,6 +4136,478 @@
       "year": 1995,
       "notes": "",
       "featured": false
+    },
+    {
+      "id": "the-monster-club",
+      "title": "The Monster Club",
+      "medium": "Film",
+      "year": 1981,
+      "notes": "Listener-suggested 1981 British horror anthology meant for kids, framed by a monster nightclub with pop-rock musical interludes.",
+      "featured": true
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "from-beyond-the-grave",
+      "title": "From Beyond the Grave",
+      "medium": "Film",
+      "year": 1974,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "tales-from-the-crypt-film",
+      "title": "Tales from the Crypt",
+      "medium": "Film",
+      "year": null,
+      "notes": "Amicus anthology film adaptation of the comic book series.",
+      "featured": false
+    },
+    {
+      "id": "the-monster-club-book",
+      "title": "The Monster Club",
+      "medium": "Book",
+      "year": 1976,
+      "notes": "Original 1976 anthology book with five tales; reprinted in 2013 with a foreword by Stephen Jones.",
+      "featured": false
+    },
+    {
+      "id": "the-pagemaster",
+      "title": "The Pagemaster",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "an-american-werewolf-in-london",
+      "title": "An American Werewolf in London",
+      "medium": "Film",
+      "year": 1981,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "the-secret-of-nimh",
+      "title": "The Secret of NIMH",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "liar-liar",
+      "title": "Liar Liar",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "the-wicker-man",
+      "title": "The Wicker Man",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "wicker",
+      "title": "Wicker",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "under-wraps",
+      "title": "Under Wraps",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "hocus-pocus",
+      "title": "Hocus Pocus",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "grease-2",
+      "title": "Grease 2",
+      "medium": "Film",
+      "year": 1982,
+      "notes": "",
+      "featured": true
+    },
+    {
+      "id": "planes-trains-and-automobiles",
+      "title": "Planes, Trains and Automobiles",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "bluey",
+      "title": "Bluey",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "crocodile-dundee",
+      "title": "Crocodile Dundee",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "grease",
+      "title": "Grease",
+      "medium": "Film",
+      "year": 1978,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "paul-blart-mall-cop",
+      "title": "Paul Blart: Mall Cop",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "the-sound-of-music",
+      "title": "The Sound of Music",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "young-sheldon",
+      "title": "Young Sheldon",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "saturday-night-live",
+      "title": "Saturday Night Live",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "airplane-ii-the-sequel",
+      "title": "Airplane II: The Sequel",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "empire-records",
+      "title": "Empire Records",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "t-j-hooker",
+      "title": "T.J. Hooker",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "happy-gilmore",
+      "title": "Happy Gilmore",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "scarface",
+      "title": "Scarface",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "inside-man",
+      "title": "Inside Man",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "king-of-the-hill",
+      "title": "King of the Hill",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "better-things",
+      "title": "Better Things",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "descendants-wicked-wonderland",
+      "title": "Descendants: Wicked Wonderland",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "title": "Beauty and the Beast",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "benson",
+      "title": "Benson",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "euphoria",
+      "title": "Euphoria",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "casino",
+      "title": "Casino",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "disturbing-behavior",
+      "title": "Disturbing Behavior",
+      "medium": "Film",
+      "year": 1998,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "cry-baby",
+      "title": "Cry-Baby",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "married-with-children",
+      "title": "Married... with Children",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "xanadu",
+      "title": "Xanadu",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "e-t-the-extra-terrestrial",
+      "title": "E.T. the Extra-Terrestrial",
+      "medium": "Film",
+      "year": 1982,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "star-trek-ii-the-wrath-of-khan",
+      "title": "Star Trek II: The Wrath of Khan",
+      "medium": "Film",
+      "year": 1982,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "rocky-iii",
+      "title": "Rocky III",
+      "medium": "Film",
+      "year": 1982,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "high-school-musical",
+      "title": "High School Musical",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "premaloka",
+      "title": "Premaloka",
+      "medium": "Film",
+      "year": null,
+      "notes": "Indian remake of Grease 2.",
+      "featured": false
+    },
+    {
+      "id": "half-baked",
+      "title": "Half Baked",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "thankskilling",
+      "title": "Thankskilling",
+      "medium": "Film",
+      "year": 2008,
+      "notes": "Tommy's Thanksgiving horror pick: a $3,500 student slasher about a killer turkey named Turkie that became a Netflix cult movie.",
+      "featured": true
+    },
+    {
+      "id": "thankskilling-3",
+      "title": "Thankskilling 3",
+      "medium": "Film",
+      "year": 2012,
+      "notes": "The $112k Kickstarter-funded direct sequel that skips Part 2 as a gag, following Turkie's puppet-heavy hunt for the last copy of Thankskilling 2.",
+      "featured": true
+    },
+    {
+      "id": "south-park",
+      "title": "South Park",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "troll-2",
+      "title": "Troll 2",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "scary-movie",
+      "title": "Scary Movie",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "chappelles-show",
+      "title": "Chappelle's Show",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "mr-show",
+      "title": "Mr. Show",
+      "medium": "TV",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "american-pie",
+      "title": "American Pie",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "evil-dead-ii",
+      "title": "Evil Dead II",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "labyrinth",
+      "title": "Labyrinth",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "the-head-hunter",
+      "title": "The Head Hunter",
+      "medium": "Film",
+      "year": 2018,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "the-tipping-point",
+      "title": "The Tipping Point",
+      "medium": "Book",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "paranormal-activity",
+      "title": "Paranormal Activity",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
+    },
+    {
+      "id": "pi",
+      "title": "Pi",
+      "medium": "Film",
+      "year": null,
+      "notes": "",
+      "featured": false
     }
   ],
   "episodes": [
@@ -4170,6 +4802,24 @@
       "number": 32,
       "title": "Ep.32 - Scholastic",
       "date": "2026-11-10"
+    },
+    {
+      "id": "ep33",
+      "number": 33,
+      "title": "Ep.33 The Monster Club",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "ep34",
+      "number": 34,
+      "title": "Ep.34 Grease 2",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "ep35",
+      "number": 35,
+      "title": "Ep.35 Thankskilling Parts 1 & 3",
+      "date": "2026-11-26"
     }
   ],
   "episodeWorks": [
@@ -7422,6 +8072,566 @@
       "pickedByHostId": null,
       "role": "mentioned",
       "evidence": "00:31:06"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-monster-club",
+      "pickedByHostId": "h-tommy-brown",
+      "role": "featured",
+      "evidence": "00:01:43"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-monster-squad",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:01:36"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "dracula",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:03:05"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "from-beyond-the-grave",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:03:39"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "tales-from-the-crypt-film",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:03:53"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-monster-club-book",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:04:43"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-pagemaster",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:06:11"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "friday-the-13th",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:08:00"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "an-american-werewolf-in-london",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:08:07"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-secret-of-nimh",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:09:16"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-twilight-zone",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:09:27"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "liar-liar",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:19:59"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "the-wicker-man",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:20:34"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "wicker",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:20:44"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "halloween",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:21:16"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "star-wars",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:33:33"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "under-wraps",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:36:51"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "hocus-pocus",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:36:51"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "grease-2",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:47:12"
+    },
+    {
+      "episodeId": "ep33",
+      "workId": "planes-trains-and-automobiles",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:47:43"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "grease-2",
+      "pickedByHostId": "h-jude-sutton",
+      "role": "featured",
+      "evidence": "00:07:26"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "bluey",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:03:25"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "crocodile-dundee",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:04:04"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "grease",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:07:47"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "paul-blart-mall-cop",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:08:46"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "the-sound-of-music",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:14:14"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "the-blob",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:15:04"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "young-sheldon",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:15:51"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "saturday-night-live",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:18:24"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "airplane-ii-the-sequel",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:18:39"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "empire-records",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:21:30"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "t-j-hooker",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:24:48"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "happy-gilmore",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:26:55"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "scarface",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:27:18"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "inside-man",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:28:12"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "king-of-the-hill",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:29:31"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "better-things",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:29:40"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "descendants-wicked-wonderland",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:35:04"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "beauty-and-the-beast",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:35:26"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "benson",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:50:09"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "euphoria",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:53:53"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "casino",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:55:08"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "disturbing-behavior",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:59:34"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "cry-baby",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:10:25"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "married-with-children",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:15:30"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "xanadu",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:17:42"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "e-t-the-extra-terrestrial",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:20:47"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "star-trek-ii-the-wrath-of-khan",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:20:53"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "rocky-iii",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:20:53"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "poltergeist",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:20:53"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "high-school-musical",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:22:00"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "premaloka",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:23:27"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "half-baked",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:32:05"
+    },
+    {
+      "episodeId": "ep34",
+      "workId": "the-monster-club",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "01:33:14"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "thankskilling",
+      "pickedByHostId": "h-tommy-brown",
+      "role": "featured",
+      "evidence": "00:05:41"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "thankskilling-3",
+      "pickedByHostId": "h-tommy-brown",
+      "role": "featured",
+      "evidence": "00:05:55"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "a-nightmare-on-elm-street",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:11:17"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "south-park",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:06:28"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "murder-party",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:07:35"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "blue-ruin",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:07:54"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "troll-2",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:08:51"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "the-room",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:08:51"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "scary-movie",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:09:05"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "chappelles-show",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:09:31"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "fight-club",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:09:34"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "halloween",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:11:17"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "friday-the-13th",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:11:17"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "mr-show",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:12:38"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "american-pie",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:16:46"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "evil-dead-ii",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:18:30"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "labyrinth",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:18:30"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "grease-2",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:21:17"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "married-with-children",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:23:19"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "the-head-hunter",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:36:41"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "sharknado",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:41:17"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "paul-blart-mall-cop",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:42:06"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "the-tipping-point",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:43:16"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "the-blair-witch-project",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:47:25"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "paranormal-activity",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:47:27"
+    },
+    {
+      "episodeId": "ep35",
+      "workId": "pi",
+      "pickedByHostId": null,
+      "role": "mentioned",
+      "evidence": "00:47:30"
     }
   ],
   "credits": [
@@ -9690,6 +10900,461 @@
       "role": "Author",
       "kind": "created",
       "evidence": "00:29:49"
+    },
+    {
+      "personId": "p-milton-subotsky",
+      "workId": "the-monster-club",
+      "role": "Producer",
+      "kind": "created",
+      "evidence": "00:06:32"
+    },
+    {
+      "personId": "p-john-carradine",
+      "workId": "the-monster-club",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:09:16"
+    },
+    {
+      "personId": "p-vincent-price",
+      "workId": "the-monster-club",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:09:29"
+    },
+    {
+      "personId": "p-donald-pleasence",
+      "workId": "the-monster-club",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:21:16"
+    },
+    {
+      "personId": "p-christopher-lee",
+      "workId": "dracula",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:03:05"
+    },
+    {
+      "personId": "p-r-chetwynd-hayes",
+      "workId": "from-beyond-the-grave",
+      "role": "Author",
+      "kind": "created",
+      "evidence": "00:03:39"
+    },
+    {
+      "personId": "p-kevin-connor",
+      "workId": "from-beyond-the-grave",
+      "role": "Director",
+      "kind": "created",
+      "evidence": "00:04:50"
+    },
+    {
+      "personId": "p-r-chetwynd-hayes",
+      "workId": "the-monster-club-book",
+      "role": "Author",
+      "kind": "created",
+      "evidence": "00:04:43"
+    },
+    {
+      "personId": "p-stephen-jones",
+      "workId": "the-monster-club-book",
+      "role": "Foreword",
+      "kind": "created",
+      "evidence": "00:38:55"
+    },
+    {
+      "personId": "p-john-carradine",
+      "workId": "the-secret-of-nimh",
+      "role": "Voice Actor",
+      "kind": "appeared",
+      "evidence": "00:09:16"
+    },
+    {
+      "personId": "p-john-carradine",
+      "workId": "the-twilight-zone",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:09:27"
+    },
+    {
+      "personId": "p-donald-pleasence",
+      "workId": "halloween",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:21:16"
+    },
+    {
+      "personId": "p-pat-birch",
+      "workId": "grease-2",
+      "role": "Director",
+      "kind": "created",
+      "evidence": "00:15:16"
+    },
+    {
+      "personId": "p-ken-finkelman",
+      "workId": "grease-2",
+      "role": "Writer",
+      "kind": "created",
+      "evidence": "00:18:28"
+    },
+    {
+      "personId": "p-michelle-pfeiffer",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:12:24"
+    },
+    {
+      "personId": "p-maxwell-caulfield",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:12:28"
+    },
+    {
+      "personId": "p-adrian-zmed",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:24:45"
+    },
+    {
+      "personId": "p-christopher-mcdonald",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:26:55"
+    },
+    {
+      "personId": "p-peter-frechette",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:28:12"
+    },
+    {
+      "personId": "p-leif-green",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:28:22"
+    },
+    {
+      "personId": "p-lorna-luft",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:28:39"
+    },
+    {
+      "personId": "p-alison-price",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:28:42"
+    },
+    {
+      "personId": "p-pamela-adlon",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:29:22"
+    },
+    {
+      "personId": "p-eve-arden",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:31:56"
+    },
+    {
+      "personId": "p-dody-goodman",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:31:56"
+    },
+    {
+      "personId": "p-sid-caesar",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:40:01"
+    },
+    {
+      "personId": "p-didi-conn",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:49:28"
+    },
+    {
+      "personId": "p-tab-hunter",
+      "workId": "grease-2",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:52:13"
+    },
+    {
+      "personId": "p-john-travolta",
+      "workId": "grease",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:13:29"
+    },
+    {
+      "personId": "p-olivia-newton-john",
+      "workId": "grease",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:13:42"
+    },
+    {
+      "personId": "p-stockard-channing",
+      "workId": "grease",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:13:47"
+    },
+    {
+      "personId": "p-pat-birch",
+      "workId": "grease",
+      "role": "Choreographer",
+      "kind": "created",
+      "evidence": "00:15:16"
+    },
+    {
+      "personId": "p-didi-conn",
+      "workId": "grease",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:31:18"
+    },
+    {
+      "personId": "p-pat-birch",
+      "workId": "saturday-night-live",
+      "role": "Choreographer",
+      "kind": "created",
+      "evidence": "00:18:24"
+    },
+    {
+      "personId": "p-lorne-michaels",
+      "workId": "saturday-night-live",
+      "role": "Creator",
+      "kind": "created",
+      "evidence": "00:18:28"
+    },
+    {
+      "personId": "p-ken-finkelman",
+      "workId": "airplane-ii-the-sequel",
+      "role": "Writer/Director",
+      "kind": "created",
+      "evidence": "00:18:39"
+    },
+    {
+      "personId": "p-maxwell-caulfield",
+      "workId": "empire-records",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:21:30"
+    },
+    {
+      "personId": "p-adrian-zmed",
+      "workId": "t-j-hooker",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:24:48"
+    },
+    {
+      "personId": "p-william-shatner",
+      "workId": "t-j-hooker",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:24:52"
+    },
+    {
+      "personId": "p-christopher-mcdonald",
+      "workId": "happy-gilmore",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:26:55"
+    },
+    {
+      "personId": "p-michelle-pfeiffer",
+      "workId": "scarface",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:27:18"
+    },
+    {
+      "personId": "p-al-pacino",
+      "workId": "scarface",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "01:22:30"
+    },
+    {
+      "personId": "p-peter-frechette",
+      "workId": "inside-man",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:28:12"
+    },
+    {
+      "personId": "p-pamela-adlon",
+      "workId": "king-of-the-hill",
+      "role": "Voice Actor",
+      "kind": "appeared",
+      "evidence": "00:29:31"
+    },
+    {
+      "personId": "p-pamela-adlon",
+      "workId": "better-things",
+      "role": "Creator",
+      "kind": "created",
+      "evidence": "00:29:40"
+    },
+    {
+      "personId": "p-didi-conn",
+      "workId": "benson",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:50:09"
+    },
+    {
+      "personId": "p-james-marsden",
+      "workId": "disturbing-behavior",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:59:41"
+    },
+    {
+      "personId": "p-john-waters",
+      "workId": "cry-baby",
+      "role": "Director",
+      "kind": "created",
+      "evidence": "01:31:38"
+    },
+    {
+      "personId": "p-katey-sagal",
+      "workId": "married-with-children",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "01:15:27"
+    },
+    {
+      "personId": "p-olivia-newton-john",
+      "workId": "xanadu",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "01:17:42"
+    },
+    {
+      "personId": "p-jordan-downey",
+      "workId": "thankskilling",
+      "role": "Director/Writer",
+      "kind": "created",
+      "evidence": "00:08:43"
+    },
+    {
+      "personId": "p-kevin-stewart",
+      "workId": "thankskilling",
+      "role": "Cinematographer/Writer",
+      "kind": "created",
+      "evidence": "00:08:43"
+    },
+    {
+      "personId": "p-wanda-lust",
+      "workId": "thankskilling",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:10:44"
+    },
+    {
+      "personId": "p-troy-smith",
+      "workId": "thankskilling",
+      "role": "Special Effects",
+      "kind": "created",
+      "evidence": "00:20:20"
+    },
+    {
+      "personId": "p-jordan-downey",
+      "workId": "thankskilling-3",
+      "role": "Director/Writer",
+      "kind": "created",
+      "evidence": "00:18:00"
+    },
+    {
+      "personId": "p-kevin-stewart",
+      "workId": "thankskilling-3",
+      "role": "Cinematographer/Writer",
+      "kind": "created",
+      "evidence": "00:18:00"
+    },
+    {
+      "personId": "p-mike-will-downey",
+      "workId": "thankskilling-3",
+      "role": "Writer",
+      "kind": "created",
+      "evidence": "00:32:12"
+    },
+    {
+      "personId": "p-troy-smith",
+      "workId": "thankskilling-3",
+      "role": "Special Effects",
+      "kind": "created",
+      "evidence": "00:20:20"
+    },
+    {
+      "personId": "p-wanda-lust",
+      "workId": "thankskilling-3",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:48:44"
+    },
+    {
+      "personId": "p-matt-stone",
+      "workId": "south-park",
+      "role": "Creator",
+      "kind": "created",
+      "evidence": "00:08:29"
+    },
+    {
+      "personId": "p-trey-parker",
+      "workId": "south-park",
+      "role": "Creator",
+      "kind": "created",
+      "evidence": "00:08:29"
+    },
+    {
+      "personId": "p-jordan-downey",
+      "workId": "the-head-hunter",
+      "role": "Director/Writer",
+      "kind": "created",
+      "evidence": "00:39:32"
+    },
+    {
+      "personId": "p-kevin-stewart",
+      "workId": "the-head-hunter",
+      "role": "Writer",
+      "kind": "created",
+      "evidence": "00:39:32"
+    },
+    {
+      "personId": "p-kevin-james",
+      "workId": "paul-blart-mall-cop",
+      "role": "Actor",
+      "kind": "appeared",
+      "evidence": "00:42:48"
+    },
+    {
+      "personId": "p-malcolm-gladwell",
+      "workId": "the-tipping-point",
+      "role": "Author",
+      "kind": "created",
+      "evidence": "00:43:16"
     }
   ],
   "workRelations": [
@@ -10356,6 +12021,91 @@
       "relation": "adapted-from",
       "evidenceEpisodeId": "ep32",
       "evidence": "00:08:40"
+    },
+    {
+      "fromWorkId": "the-monster-squad",
+      "toWorkId": "the-monster-club",
+      "relation": "similar"
+    },
+    {
+      "fromWorkId": "the-monster-club-book",
+      "toWorkId": "the-monster-club",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "the-pagemaster",
+      "toWorkId": "the-monster-club",
+      "relation": "similar"
+    },
+    {
+      "fromWorkId": "under-wraps",
+      "toWorkId": "the-monster-club",
+      "relation": "successor"
+    },
+    {
+      "fromWorkId": "hocus-pocus",
+      "toWorkId": "the-monster-club",
+      "relation": "successor"
+    },
+    {
+      "fromWorkId": "grease",
+      "toWorkId": "grease-2",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "cry-baby",
+      "toWorkId": "grease-2",
+      "relation": "similar"
+    },
+    {
+      "fromWorkId": "high-school-musical",
+      "toWorkId": "grease-2",
+      "relation": "inspired-by"
+    },
+    {
+      "fromWorkId": "premaloka",
+      "toWorkId": "grease-2",
+      "relation": "adapted-from"
+    },
+    {
+      "fromWorkId": "the-monster-club",
+      "toWorkId": "grease-2",
+      "relation": "similar"
+    },
+    {
+      "fromWorkId": "south-park",
+      "toWorkId": "thankskilling",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "troll-2",
+      "toWorkId": "thankskilling",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "the-room",
+      "toWorkId": "thankskilling",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "friday-the-13th",
+      "toWorkId": "thankskilling",
+      "relation": "similar"
+    },
+    {
+      "fromWorkId": "evil-dead-ii",
+      "toWorkId": "thankskilling-3",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "labyrinth",
+      "toWorkId": "thankskilling-3",
+      "relation": "precursor"
+    },
+    {
+      "fromWorkId": "grease-2",
+      "toWorkId": "thankskilling-3",
+      "relation": "similar"
     }
   ],
   "hostRelations": [
